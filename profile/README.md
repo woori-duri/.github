@@ -1,3 +1,5 @@
+<img width="496" height="369" alt="우리두리정산 발표 자료" src="https://github.com/user-attachments/assets/cd34b45c-0aa2-432c-8268-848794fa3c31" />
+
 # 우리두리정산
 
 **플랫폼과 판매자를 잇는 은행 중심의 B2B 통합 정산 플랫폼**
